@@ -24,8 +24,8 @@
 <!-- BEGIN GENERATED:STATS -->
 <table>
   <tr>
-    <td width="50%" align="center" valign="middle"><img src="https://raw.githubusercontent.com/kulraj025/kulraj025/main/assets/stats.svg" alt="GitHub statistics: 80 commits in 2026, 12 stars, 0 pull requests, 0 issues, 11 public repositories" width="100%" style="max-width:460px" /></td>
-    <td width="50%" align="center" valign="middle"><img src="https://raw.githubusercontent.com/kulraj025/kulraj025/main/assets/langs.svg" alt="Languages by bytes: TypeScript 44%, Python 25%, PHP 16%, CSS 5%, JavaScript 3%, HTML 3%" width="100%" style="max-width:460px" /></td>
+    <td width="50%" align="center" valign="middle"><img src="https://raw.githubusercontent.com/kulraj025/kulraj025/main/assets/stats.svg" alt="GitHub statistics: 122 commits in 2026, 15 stars, 0 pull requests, 0 issues, 13 public repositories" width="100%" style="max-width:460px" /></td>
+    <td width="50%" align="center" valign="middle"><img src="https://raw.githubusercontent.com/kulraj025/kulraj025/main/assets/langs.svg" alt="Languages by bytes: TypeScript 29%, Python 20%, JavaScript 19%, HTML 12%, PHP 11%, CSS 6%" width="100%" style="max-width:460px" /></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><img src="https://streak-stats.demolab.com/?user=kulraj025&theme=tokyonight&hide_border=true&ringColor=22D3EE&fireColor=22D3EE&currStreakNumColor=22D3EE&sideLabelsColor=7DD3FC" alt="Contribution streak: current streak, longest streak and total contributions" width="100%" style="max-width:560px" /></td>
@@ -127,7 +127,7 @@
 <p align="center"><code style="color:#22D3EE;font-size:11px;letter-spacing:0.22em">NOTE</code></p>
 
 <!-- BEGIN GENERATED:QUOTE -->
-<p align="center"><sub>If you cannot explain why it answered, you have not finished.</sub></p>
+<p align="center"><sub>Ship it, then instrument it, then explain it.</sub></p>
 <!-- END GENERATED:QUOTE -->
 
 ---
