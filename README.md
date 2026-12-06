@@ -24,7 +24,7 @@
 <!-- BEGIN GENERATED:STATS -->
 <table>
   <tr>
-    <td width="50%" align="center" valign="middle"><img src="https://raw.githubusercontent.com/kulraj025/kulraj025/main/assets/stats.svg" alt="GitHub statistics: 126 commits in 2026, 15 stars, 0 pull requests, 0 issues, 13 public repositories" width="100%" style="max-width:460px" /></td>
+    <td width="50%" align="center" valign="middle"><img src="https://raw.githubusercontent.com/kulraj025/kulraj025/main/assets/stats.svg" alt="GitHub statistics: 130 commits in 2026, 15 stars, 0 pull requests, 0 issues, 13 public repositories" width="100%" style="max-width:460px" /></td>
     <td width="50%" align="center" valign="middle"><img src="https://raw.githubusercontent.com/kulraj025/kulraj025/main/assets/langs.svg" alt="Languages by bytes: TypeScript 28%, JavaScript 20%, Python 19%, HTML 13%, PHP 11%, CSS 7%" width="100%" style="max-width:460px" /></td>
   </tr>
   <tr>
@@ -127,7 +127,7 @@
 <p align="center"><code style="color:#22D3EE;font-size:11px;letter-spacing:0.22em">NOTE</code></p>
 
 <!-- BEGIN GENERATED:QUOTE -->
-<p align="center"><sub>Explainable beats impressive.</sub></p>
+<p align="center"><sub>Build small, check everything, write down the rest.</sub></p>
 <!-- END GENERATED:QUOTE -->
 
 ---
