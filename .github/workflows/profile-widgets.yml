@@ -200,7 +200,7 @@ jobs:
             # The 3D calendar above may have pushed first, but this is the same
             # HEAD, so a plain push is correct. Retried once because the validate
             # workflow is not the only thing that can land on main.
-            git push origin HEAD:main || (git fetch origin main && git rebase origin/main && git push origin HEAD:main)
+            git pull --rebase origin main && git push origin HEAD:main
           fi
 
       # snk writes its SVGs into the working tree and exits 0. It does NOT commit
